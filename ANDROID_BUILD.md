@@ -1,0 +1,45 @@
+# QEMU Android/NDK build record (Schlen fork)
+
+This file records the provenance of the QEMU 11.1.4 binaries used by Schlen Terminal's QEMU TCG runtime. It is a factual build record; full build scripts and Termux-derived patch files are still being consolidated into this repository.
+
+## Baseline
+
+- Upstream: https://github.com/qemu/qemu
+- Tag: `v11.1.4` (`d82d183997549b1c62836a19621dad1cb48fbaf5`)
+- Schlen branch: `schlen/main`
+- License: GPL-2.0 (see `COPYING` / `LICENSE`); some components under LGPL/compatible licenses as marked in upstream source files.
+
+## Build environment recorded on the Debian build node
+
+- Target: Android AArch64 (`qemu-system-aarch64`, `qemu-img`), NDK r27 (`27.0.12077973`), Meson 1.12.1, Ninja 1.10.1.
+- Termux AArch64 sysroot dependencies: glib, pixman, libslirp, libffi, pcre2, zlib, iconv; self-built `libfdt`.
+- Termux Android patches and build scripts were used as reference; Android/Termux patch files will be tracked here in a follow-up commit.
+- `patchelf` 0.19.3 was used to normalize `NEEDED`, `SONAME` and `RUNPATH` in the produced shared library closure.
+- Every native ELF in the closure has 16 KB-aligned LOAD segments for Android 17 compatibility.
+
+## Artifact correspondence
+
+These binaries are packaged in `BR-get/schlen-runtime` under `prebuilt/qemu/arm64-v8a/` and copied into `:runtime-qemu` by Gradle:
+
+| File | Bytes | SHA256 |
+|---|---:|---|
+| `libandroid-shmem.so` | 68089 | `04eb031e9f55b688046b0fc3c36c7c9774a1365e461254fb9a73c90f8682964b` |
+| `libandroid-support.so` | 67865 | `aadf46f6e8c869dd6d029bb73d0d0d5c54435f271ca468f327d0947ca2674197` |
+| `libfdt.so` | 40904 | `3eb814cb8a4ba3cdb1801e648d691753dd02d1a9f81be1d3ebbb248a303fbe3d` |
+| `libffi.so` | 87560 | `49033a36358ba50e00722687692eec72bdadf0bb897637f3ba0faa2b95d4a19d` |
+| `libgio-2.0.so` | 2573025 | `9fee447592b7d764b6a4e8f9e5dab2ff49d8ab4930e060e8c42e70b0dc550cd5` |
+| `libglib-2.0.so` | 1354873 | `1389607b48af6ca848047e9f85863c24b2a5ab8fcc7d6981e427c56618f6306e` |
+| `libgmodule-2.0.so` | 134713 | `e580a515abc26382ab13c8f98256bf3ecd70159c9089289d0059bed2ba71b022` |
+| `libgobject-2.0.so` | 492529 | `9930a12dc69bef46bf7e56c4a381f3ab61be5aa0fd5166d60fcca7b4743f0368` |
+| `libiconv.so` | 1083488 | `a724d732f41a944e3ba62a6d2623b54a0dc91d5fa89ea0a00ffc249fac99708f` |
+| `libpcre2-8.so` | 479984 | `c377920ae65a2459379855f436d0fa794840e87f04102696998336b7134727b7` |
+| `libpixman-1.so` | 566680 | `9255dc3246c20d3c70451f5cf1e1dec98ec28551642add6a9899c4594eba02d4` |
+| `libqemu-img.so` | 2301553 | `09fb7b3eed7db82ddbf0bb00ea195a4a5e299eb3972bd1dd1d70c720521cf597` |
+| `libqemu-system-aarch64.so` | 36127449 | `2fa69097049a239e7428c4e7e11f37e53622b37655377def0cb365a60b7056bd` |
+| `libslirp.so` | 134321 | `86093801cd56caab1465aa2c1c63e1f5c105067387552a5f81b68bef8b007538` |
+| `libz.so` | 134297 | `65edcdeff66cef9e0cb92f945c97a0aaea31ea6a317d57305d8847ff9af2607d` |
+
+## Follow-up required in this fork
+
+- Add the exact configure flags, Termux-derived patches and reproducible build script used on the build node.
+- Re-run the build from this repository and compare the resulting SHA256 list before replacing the binary closure in `BR-get/schlen-runtime`.
