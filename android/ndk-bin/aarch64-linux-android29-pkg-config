@@ -1,0 +1,4 @@
+#!/bin/sh
+export PKG_CONFIG_SYSROOT_DIR=/opt/termux-sysroot
+export PKG_CONFIG_LIBDIR=/opt/termux-sysroot/data/data/com.termux/files/usr/lib/pkgconfig
+exec /usr/bin/pkg-config "$@"

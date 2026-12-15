@@ -1,0 +1,42 @@
+# QEMU configure log Tue Dec 15 14:26:40 CST 2026
+# Configured with: '../qemu-11.1.4/configure' '--target-list=aarch64-softmmu' '--cross-prefix=aarch64-linux-android29-' '--prefix=/opt/schlen-qemu-install' '--disable-docs' '--disable-werror' '--disable-stack-protector' '--disable-guest-agent' '--disable-gtk' '--disable-sdl' '--disable-sdl-image' '--disable-vte' '--disable-vnc' '--disable-spice' '--disable-curses' '--disable-gnutls' '--disable-nettle' '--disable-gcrypt' '--disable-curl' '--disable-libssh' '--disable-libnfs' '--disable-libusb' '--disable-usb-redir' '--disable-lzo' '--disable-snappy' '--disable-bzip2' '--disable-lzfse' '--disable-zstd' '--disable-png' '--disable-xen' '--disable-xen-pci-passthrough' '--disable-seccomp' '--disable-libiscsi' '--disable-libvduse' '--disable-multiprocess' '--disable-plugins' '--disable-bpf' '--disable-vhost-crypto' '--disable-vhost-kernel' '--disable-vhost-net' '--disable-vhost-user' '--disable-vhost-user-blk-server' '--disable-vhost-vdpa' '--enable-virtfs' '--enable-slirp' '--enable-fdt=system' '--enable-trace-backends=nop'
+
+#
+aarch64-linux-android29-gcc -O2 -g0 -I/opt/termux-sysroot/data/data/com.termux/files/usr/include -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+aarch64-linux-android29-gcc -O2 -g0 -I/opt/termux-sysroot/data/data/com.termux/files/usr/include -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: __x86_64__ not defined
+    2 | #error __x86_64__ not defined
+      |  ^
+1 error generated.
+aarch64-linux-android29-gcc -O2 -g0 -I/opt/termux-sysroot/data/data/com.termux/files/usr/include -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: __sparc__ not defined
+    2 | #error __sparc__ not defined
+      |  ^
+1 error generated.
+aarch64-linux-android29-gcc -O2 -g0 -I/opt/termux-sysroot/data/data/com.termux/files/usr/include -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: _ARCH_PPC64 not defined
+    2 | #error _ARCH_PPC64 not defined
+      |  ^
+1 error generated.
+aarch64-linux-android29-gcc -O2 -g0 -I/opt/termux-sysroot/data/data/com.termux/files/usr/include -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: __s390x__ not defined
+    2 | #error __s390x__ not defined
+      |  ^
+1 error generated.
+aarch64-linux-android29-gcc -O2 -g0 -I/opt/termux-sysroot/data/data/com.termux/files/usr/include -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: __riscv not defined
+    2 | #error __riscv not defined
+      |  ^
+1 error generated.
+aarch64-linux-android29-gcc -O2 -g0 -I/opt/termux-sysroot/data/data/com.termux/files/usr/include -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+aarch64-linux-android29-gcc -O2 -g0 -I/opt/termux-sysroot/data/data/com.termux/files/usr/include -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+aarch64-linux-android29-gcc -O2 -g0 -I/opt/termux-sysroot/data/data/com.termux/files/usr/include -Werror -fPIE -DPIE -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -L/opt/termux-sysroot/data/data/com.termux/files/usr/lib -l:libandroid-setjmp.a -Wl,-rpath-link,/opt/termux-sysroot/data/data/com.termux/files/usr/lib -landroid-shmem -llog -pie
+aarch64-linux-android29-gcc -O2 -g0 -I/opt/termux-sysroot/data/data/com.termux/files/usr/include -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -L/opt/termux-sysroot/data/data/com.termux/files/usr/lib -l:libandroid-setjmp.a -Wl,-rpath-link,/opt/termux-sysroot/data/data/com.termux/files/usr/lib -landroid-shmem -llog
+config-temp/qemu-conf.c:2:3: error: LITTLE
+    2 | # error LITTLE
+      |   ^
+1 error generated.
+aarch64-linux-android29-gcc -o config-temp/qemu-conf.o -c config-temp/qemu-conf.c
+aarch64-linux-android29-gcc -r -nostdlib -o config-temp/qemu-conf2.o config-temp/qemu-conf.o -lgcc
+ld.lld: error: unable to find library -lgcc
+clang: error: linker command failed with exit code 1 (use -v to see invocation)

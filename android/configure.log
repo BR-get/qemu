@@ -1,0 +1,571 @@
+python determined to be '/usr/bin/python3'
+python version: Python 3.10.12
+mkvenv: Creating non-isolated virtual environment at 'pyvenv'
+mkvenv: checking for meson>=1.5.0
+mkvenv: checking for pycotap>=1.1.0
+mkvenv: installing pycotap==1.3.1
+mkvenv: checking for qemu.qmp>=0.0.5
+mkvenv: checking for setuptools>=44.1.1
+mkvenv: checking for wheel>=0.34.2
+mkvenv: checking for pip>=20.3.4
+mkvenv: installing qemu.qmp==0.0.6
+mkvenv: installing /root/schlen-qemu/qemu-11.1.4/python
+The Meson build system
+Version: 1.12.1
+Source dir: /root/schlen-qemu/qemu-11.1.4
+Build dir: /root/schlen-qemu/build-aarch64
+Build type: cross build
+Project name: qemu
+Project version: 11.1.4
+C compiler for the host machine: aarch64-linux-android29-gcc (clang 18.0.1 "Android (12027248, +pgo, +bolt, +lto, +mlgo, based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)")
+C linker for the host machine: aarch64-linux-android29-gcc ld.lld 18.0.1
+C compiler for the build machine: cc (gcc 11.4.0 "cc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+C linker for the build machine: cc ld.bfd 2.38
+Build machine cpu family: x86_64
+Build machine cpu: x86_64
+Host machine cpu family: aarch64
+Host machine cpu: aarch64
+Target machine cpu family: aarch64
+Target machine cpu: aarch64
+Program scripts/symlink-install-tree.py found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/scripts/symlink-install-tree.py)
+Program sh found: YES (/usr/bin/sh)
+Program python3 found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3)
+Compiler for language rust skipped: feature rust disabled
+Program iasl found: NO
+Program bzip2 found: YES (/usr/bin/bzip2)
+Checking for size of "void *" : 8 
+Compiler for C supports arguments -fno-link-libatomic: NO 
+Compiler for C supports link arguments -Wl,-z,relro: YES 
+Compiler for C supports link arguments -Wl,-z,now: YES 
+Checking if "-fzero-call-used-regs=used-gpr" compiles: YES 
+Compiler for C supports arguments -D_GNU_SOURCE: YES 
+Compiler for C supports arguments -D_FILE_OFFSET_BITS=64: YES 
+Compiler for C supports arguments -D_LARGEFILE_SOURCE: YES 
+Compiler for C supports arguments -fno-strict-aliasing: YES 
+Compiler for C supports arguments -fno-common: YES 
+Compiler for C supports arguments -fwrapv: YES 
+Compiler for C supports arguments -ftrivial-auto-var-init=zero: YES 
+Compiler for C supports arguments -fzero-init-padding-bits=all: NO 
+Compiler for C supports arguments -fzero-call-used-regs=used-gpr: YES 
+Compiler for C supports arguments -Wempty-body: YES 
+Compiler for C supports arguments -Wendif-labels: YES 
+Compiler for C supports arguments -Wexpansion-to-defined: YES 
+Compiler for C supports arguments -Wformat-overflow=2: NO 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Wformat-y2k: YES 
+Compiler for C supports arguments -Wignored-qualifiers: YES 
+Compiler for C supports arguments -Wimplicit-fallthrough=2: NO 
+Compiler for C supports arguments -Winit-self: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wold-style-declaration: NO 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wshadow=local: NO 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wtype-limits: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wvla: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Compiler for C supports arguments -Wno-gnu-variable-sized-type-not-at-end: YES 
+Compiler for C supports arguments -Wno-initializer-overrides: YES 
+Compiler for C supports arguments -Wno-missing-include-dirs: YES 
+Compiler for C supports arguments -Wno-psabi: YES 
+Compiler for C supports arguments -Wno-shift-negative-value: YES 
+Compiler for C supports arguments -Wno-string-plus-int: YES 
+Compiler for C supports arguments -Wno-tautological-type-limit-compare: YES 
+Compiler for C supports arguments -Wno-typedef-redefinition: YES 
+Compiler for C supports arguments -Wthread-safety: YES 
+Program cgcc found: NO
+Library m found: YES
+Run-time dependency threads found: YES
+Library util found: YES
+Run-time dependency appleframeworks found: NO  (tried framework)
+Found pkg-config: YES (/root/schlen-qemu/ndk-bin/aarch64-linux-android29-pkg-config) 0.29.2
+Run-time dependency glib-2.0 found: YES 2.90.2
+Run-time dependency gio-2.0 found: YES 2.90.2
+Program gdbus-codegen found: YES (/usr/bin/gdbus-codegen)
+Run-time dependency gio-unix-2.0 found: YES 2.90.2
+Program scripts/xml-preprocess.py found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/scripts/xml-preprocess.py)
+Run-time dependency pixman-1 found: YES 0.46.4
+Run-time dependency zlib found: YES 1.4
+Has header "libaio.h" : NO 
+Run-time dependency liburing found: NO  (tried pkg-config)
+Dependency libnfs for host machine skipped: feature libnfs disabled
+Run-time dependency appleframeworks found: NO  (tried framework)
+Run-time dependency appleframeworks found: NO  (tried framework)
+Dependency libseccomp for host machine skipped: feature seccomp disabled
+Has header "cap-ng.h" : NO 
+Run-time dependency xkbcommon found: NO  (tried pkg-config)
+Run-time dependency slirp found: YES 4.9.7
+Has header "libvdeplug.h" : NO 
+Run-time dependency libpulse found: NO  (tried pkg-config)
+Run-time dependency alsa found: NO  (tried pkg-config)
+Run-time dependency jack found: NO  (tried pkg-config)
+Run-time dependency libpipewire-0.3 found: NO  (tried pkg-config)
+Run-time dependency sndio found: NO  (tried pkg-config)
+Run-time dependency spice-protocol found: NO  (tried pkg-config)
+Checking for function "shm_open" : NO 
+Library rt found: YES
+Dependency libiscsi for host machine skipped: feature libiscsi disabled
+Dependency libzstd for host machine skipped: feature zstd disabled
+Run-time dependency qpl found: NO  (tried pkg-config)
+Run-time dependency libwd found: NO  (tried pkg-config)
+Run-time dependency libwd_comp found: NO  (tried pkg-config)
+Run-time dependency qatzip found: NO  (tried pkg-config)
+Run-time dependency virglrenderer found: NO  (tried pkg-config)
+Run-time dependency rutabaga_gfx_ffi found: NO  (tried pkg-config)
+Run-time dependency blkio found: NO  (tried pkg-config)
+Dependency libcurl for host machine skipped: feature curl disabled
+Run-time dependency libudev found: NO  (tried pkg-config)
+Run-time dependency igvm found: NO  (tried pkg-config)
+Library mpathpersist found: NO
+Has header "brlapi.h" : NO 
+Dependency sdl2 for host machine skipped: feature sdl disabled
+Library rados found: NO
+Has header "rbd/librbd.h" : NO 
+Dependency libssh for host machine skipped: feature libssh disabled
+Library bz2 skipped: feature bzip2 disabled
+Library lzfse skipped: feature lzfse disabled
+Has header "sys/soundcard.h" : NO 
+Run-time dependency epoxy found: NO  (tried pkg-config)
+Has header "epoxy/egl.h" with dependency epoxy: NO 
+Found CMake: NO
+Run-time dependency libcbor found: NO  (tried pkg-config and cmake)
+Dependency libgcrypt for host machine skipped: feature gcrypt disabled
+Dependency nettle for host machine skipped: feature nettle disabled
+Run-time dependency capstone found: NO  (tried pkg-config)
+Run-time dependency gmp found: NO  (tried pkg-config)
+Run-time dependency x11 found: NO  (tried pkg-config)
+Has header "security/pam_appl.h" : NO 
+Library snappy skipped: feature snappy disabled
+Library lzo2 skipped: feature lzo disabled
+Has header "numa.h" : NO 
+Library fdt found: YES
+Has header "rdma/rdma_cma.h" : NO 
+Library ibverbs found: NO
+Run-time dependency libcacard found: NO  (tried pkg-config)
+Run-time dependency u2f-emu found: NO  (tried pkg-config)
+Run-time dependency canokey-qemu found: NO  (tried pkg-config)
+Dependency libusbredirparser-0.5 for host machine skipped: feature usb_redir disabled
+Dependency libusb-1.0 for host machine skipped: feature libusb disabled
+Run-time dependency libpmem found: NO  (tried pkg-config)
+Run-time dependency libdaxctl found: NO  (tried pkg-config)
+Run-time dependency libkeyutils found: NO  (tried pkg-config)
+Checking for function "gettid" : YES 
+Run-time dependency libselinux found: NO  (tried pkg-config)
+Checking for function "malloc_trim" : NO 
+Run-time dependency fuse3 found: NO  (tried pkg-config)
+Dependency libbpf for host machine skipped: feature bpf disabled
+Run-time dependency libdw found: NO  (tried pkg-config)
+Header "linux/fs.h" has symbol "FIFREEZE" : YES 
+Header "linux/fs.h" has symbol "FITRIM" : YES 
+Has header "linux/magic.h" : YES 
+Has header "valgrind/valgrind.h" : NO 
+Has header "linux/btrfs.h" : YES 
+Has header "libdrm/drm.h" : NO 
+Has header "linux/openat2.h" : YES 
+Has header "pty.h" : YES 
+Has header "sys/disk.h" : NO 
+Has header "sys/ioccom.h" : NO 
+Has header "sys/kcov.h" : NO 
+Checking for function "close_range" : NO 
+Checking for function "accept4" : YES 
+Checking for function "clock_adjtime" : YES 
+Checking for function "dup3" : YES 
+Checking for function "fallocate" : YES 
+Checking for function "posix_fallocate" : YES 
+Checking for function "sched_getcpu" : NO 
+Checking for function "posix_memalign" : YES 
+Checking for function "_aligned_malloc" : NO 
+Checking for function "valloc" : NO 
+Checking for function "memalign" : YES 
+Checking for function "ppoll" : YES 
+Checking for function "preadv" : NO 
+Checking for function "pthread_fchdir_np" : NO 
+Checking for function "sendfile" : YES 
+Checking for function "setns" : YES 
+Checking for function "unshare" : YES 
+Checking for function "syncfs" : YES 
+Checking for function "sync_file_range" : YES 
+Checking for function "timerfd_create" : YES 
+Checking for function "getloadavg" : YES 
+Checking for function "htonll" : NO 
+Checking for function "copy_file_range" : NO 
+Checking for function "getifaddrs" : YES 
+Checking for function "openpty" with dependency -lutil: YES 
+Checking for function "strchrnul" : YES 
+Checking for function "system" : YES 
+Header "sys/inotify.h" has symbol "inotify_init1" : YES 
+Checking for function "inotify_init1" : YES 
+Header "linux/blkzoned.h" has symbol "BLKOPENZONE" : YES 
+Header "linux/falloc.h" has symbol "FALLOC_FL_PUNCH_HOLE" : YES 
+Header "linux/falloc.h" has symbol "FALLOC_FL_KEEP_SIZE" : YES 
+Header "linux/falloc.h" has symbol "FALLOC_FL_ZERO_RANGE" : YES 
+Has header "linux/fiemap.h" : YES 
+Header "linux/fs.h" has symbol "FS_IOC_FIEMAP" : YES 
+Header "sched.h" has symbol "getcpu" : NO 
+Checking for function "getrandom" : YES 
+Header "sys/random.h" has symbol "GRND_NONBLOCK" : YES 
+Header "sys/prctl.h" has symbol "PR_SET_TIMERSLACK" : YES 
+Header "linux/rtnetlink.h" has symbol "IFLA_PROTO_DOWN" : YES 
+Header "sys/sysmacros.h" has symbol "makedev" : YES 
+Header "getopt.h" has symbol "optreset" : YES 
+Header "netinet/in.h" has symbol "IPPROTO_MPTCP" : YES 
+Header "netinet/tcp.h" has symbol "TCP_KEEPCNT" : YES 
+Header "netinet/tcp.h" has symbol "TCP_KEEPIDLE" : YES 
+Header "netinet/tcp.h" has symbol "TCP_KEEPINTVL" : YES 
+Checking whether type "struct sigevent" has member "sigev_notify_thread_id" : YES 
+Checking whether type "struct stat" has member "st_atim" : YES 
+Checking whether type "struct blk_zone" has member "capacity" : YES 
+Checking for type "struct iovec" : YES 
+Checking for type "struct utmpx" : YES 
+Checking for type "struct mmsghdr" : YES 
+Header "asm/hwprobe.h" has symbol "RISCV_HWPROBE_EXT_ZBA" : NO 
+Header "linux/vm_sockets.h" has symbol "AF_VSOCK" : YES 
+Program scripts/minikconf.py found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/scripts/minikconf.py)
+Configuring aarch64-softmmu-config-target.h using configuration
+Configuring aarch64-softmmu-config-devices.mak with command
+Reading depfile: /root/schlen-qemu/build-aarch64/meson-private/aarch64-softmmu-config-devices.mak.d
+Configuring aarch64-softmmu-config-devices.h using configuration
+Program scripts/make-config-poison.sh found: YES (/root/schlen-qemu/qemu-11.1.4/scripts/make-config-poison.sh)
+Configuring config-host.h using configuration
+Configuring run using configuration
+Program scripts/hxtool found: YES (/root/schlen-qemu/qemu-11.1.4/scripts/hxtool)
+Program scripts/shaderinclude.py found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/scripts/shaderinclude.py)
+Program scripts/qapi-gen.py found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/scripts/qapi-gen.py)
+Program scripts/qemu-version.sh found: YES (/root/schlen-qemu/qemu-11.1.4/scripts/qemu-version.sh)
+
+Executing subproject keycodemapdb for machine: host 
+
+keycodemapdb| Project name: keycodemapdb
+keycodemapdb| Project version: undefined
+keycodemapdb| Program tools/keymap-gen found: YES (/root/schlen-qemu/qemu-11.1.4/subprojects/keycodemapdb/tools/keymap-gen)
+keycodemapdb| Build targets in project: 446
+keycodemapdb| Subproject keycodemapdb finished.
+
+Program scripts/decodetree.py found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/scripts/decodetree.py)
+Program ../scripts/feature_to_c.py found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/gdbstub/../scripts/feature_to_c.py)
+Program ../scripts/modules/module_block.py found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/block/../scripts/modules/module_block.py)
+Program ../scripts/block-coroutine-wrapper.py found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/block/../scripts/block-coroutine-wrapper.py)
+Program scripts/modinfo-collect.py found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/scripts/modinfo-collect.py)
+Program scripts/modinfo-generate.py found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/scripts/modinfo-generate.py)
+Program scripts/rust/rust_root_crate.sh found: YES (/root/schlen-qemu/qemu-11.1.4/scripts/rust/rust_root_crate.sh)
+Configuring 50-edk2-i386-secure.json using configuration
+Configuring 50-edk2-x86_64-secure.json using configuration
+Configuring 60-edk2-aarch64.json using configuration
+Configuring 60-edk2-arm.json using configuration
+Configuring 60-edk2-i386.json using configuration
+Configuring 60-edk2-x86_64.json using configuration
+Configuring 60-edk2-loongarch64.json using configuration
+Configuring 60-edk2-riscv64.json using configuration
+Program dtc found: NO
+Program qemu-keymap found: NO
+Program /root/schlen-qemu/build-aarch64/pyvenv/bin/sphinx-build skipped: feature docs disabled
+Program bash found: YES 5.1.8 5.1.8 (/usr/bin/bash)
+Program /root/schlen-qemu/qemu-11.1.4/scripts/decodetree.py found: YES (/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/scripts/decodetree.py)
+
+Executing subproject berkeley-softfloat-3 for machine: host 
+
+berkeley-softfloat-3| Project name: berkeley-softfloat-3
+berkeley-softfloat-3| Project version: undefined
+berkeley-softfloat-3| C compiler for the host machine: aarch64-linux-android29-gcc (clang 18.0.1 "Android (12027248, +pgo, +bolt, +lto, +mlgo, based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)")
+berkeley-softfloat-3| C linker for the host machine: aarch64-linux-android29-gcc ld.lld 18.0.1
+berkeley-softfloat-3| C compiler for the build machine: cc (gcc 11.4.0 "cc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+berkeley-softfloat-3| C linker for the build machine: cc ld.bfd 2.38
+berkeley-softfloat-3| Configuring platform.h using configuration
+berkeley-softfloat-3| Build targets in project: 556
+berkeley-softfloat-3| Subproject berkeley-softfloat-3 finished.
+
+
+Executing subproject berkeley-testfloat-3 for machine: host 
+
+berkeley-testfloat-3| Project name: berkeley-testfloat-3
+berkeley-testfloat-3| Project version: undefined
+berkeley-testfloat-3| C compiler for the host machine: aarch64-linux-android29-gcc (clang 18.0.1 "Android (12027248, +pgo, +bolt, +lto, +mlgo, based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)")
+berkeley-testfloat-3| C linker for the host machine: aarch64-linux-android29-gcc ld.lld 18.0.1
+berkeley-testfloat-3| C compiler for the build machine: cc (gcc 11.4.0 "cc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+berkeley-testfloat-3| C linker for the build machine: cc ld.bfd 2.38
+berkeley-testfloat-3| Configuring platform.h using configuration
+berkeley-testfloat-3| Compiler for C supports arguments -Wno-ignored-pragmas: YES
+berkeley-testfloat-3| Build targets in project: 558
+berkeley-testfloat-3| Subproject berkeley-testfloat-3 finished.
+
+Program diff found: YES (/usr/bin/diff)
+Program dbus-daemon found: YES (/usr/bin/dbus-daemon)
+Run-time dependency sysprof-capture-4 found: NO  (tried pkg-config)
+WARNING: Static library 'glib-2.0' not found for dependency 'glib-2.0', may not be statically linked
+WARNING: Static library 'iconv' not found for dependency 'glib-2.0', may not be statically linked
+WARNING: Static library 'pcre2-8' not found for dependency 'glib-2.0', may not be statically linked
+WARNING: Static library 'pthread' not found for dependency 'glib-2.0', may not be statically linked
+Run-time dependency glib-2.0 found: YES 2.90.2
+Program initrd-stress.sh found: YES (/root/schlen-qemu/qemu-11.1.4/tests/migration-stress/initrd-stress.sh)
+Build targets in project: 740
+
+qemu 11.1.4
+
+  Build environment
+    Build directory                 : /root/schlen-qemu/build-aarch64
+    Source path                     : /root/schlen-qemu/qemu-11.1.4
+    Download dependencies           : YES
+
+  Directories
+    Install prefix                  : /opt/schlen-qemu-install
+    BIOS directory                  : share/qemu
+    firmware path                   : share/qemu-firmware
+    binary directory                : /opt/schlen-qemu-install/bin
+    library directory               : /opt/schlen-qemu-install/lib
+    module directory                : lib/qemu
+    libexec directory               : /opt/schlen-qemu-install/libexec
+    include directory               : /opt/schlen-qemu-install/include
+    config directory                : /opt/schlen-qemu-install/etc
+    local state directory           : /opt/schlen-qemu-install/var
+    Manual directory                : /opt/schlen-qemu-install/share/man
+    Doc directory                   : /opt/schlen-qemu-install/share/doc
+
+  Host binaries
+    python                          : /root/schlen-qemu/build-aarch64/pyvenv/bin/python3 (version: 3.10)
+    sphinx-build                    : NO
+    gdb                             : 
+    iasl                            : NO
+    genisoimage                     : 
+    smbd                            : /usr/sbin/smbd
+
+  Configurable features
+    Documentation                   : NO
+    system-mode emulation           : YES
+    user-mode emulation             : NO
+    block layer                     : YES
+    Install blobs                   : YES
+    module support                  : NO
+    fuzzing support                 : NO
+    Audio drivers                   : 
+    Trace backends                  : nop
+    QOM debugging                   : YES
+    Relocatable install             : YES
+    vhost-kernel support            : NO
+    vhost-net support               : NO
+    vhost-user support              : NO
+    vhost-user-crypto support       : NO
+    vhost-user-blk server support   : NO
+    vhost-vdpa support              : NO
+    build guest agent               : NO
+
+  Compilation
+    host CPU                        : aarch64
+    host endianness                 : little
+    C compiler                      : aarch64-linux-android29-gcc
+    Host C compiler                 : cc
+    C++ compiler                    : NO
+    Objective-C compiler            : NO
+    Rust support                    : NO
+    CFLAGS                          : -O2 -g0 -I/opt/termux-sysroot/data/data/com.termux/files/usr/include -g -O2
+    LDFLAGS                         : -O2 -g0 -I/opt/termux-sysroot/data/data/com.termux/files/usr/include -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -L/opt/termux-sysroot/data/data/com.termux/files/usr/lib -l:libandroid-setjmp.a -Wl,-rpath-link,/opt/termux-sysroot/data/data/com.termux/files/usr/lib -landroid-shmem -llog
+    QEMU_CFLAGS                     : -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -fno-strict-aliasing -fno-common -fwrapv -ftrivial-auto-var-init=zero -fzero-init-padding-bits=all -fzero-call-used-regs=used-gpr
+    QEMU_LDFLAGS                    : -Wl,-z,relro -Wl,-z,now
+    link-time optimization (LTO)    : NO
+    PIE                             : YES
+    static build                    : NO
+    malloc trim support             : NO
+    membarrier                      : NO
+    debug graph lock                : NO
+    debug stack usage               : NO
+    mutex debugging                 : NO
+    memory allocator                : system
+    avx2 optimization               : NO
+    avx512bw optimization           : NO
+    gcov                            : NO
+    thread sanitizer                : NO
+    CFI support                     : NO
+    strip binaries                  : NO
+    sparse                          : NO
+    mingw32 support                 : NO
+
+  Targets and accelerators
+    KVM support                     : YES
+    Nitro support                   : YES
+    HVF support                     : NO
+    WHPX support                    : NO
+    NVMM support                    : NO
+    MSHV support                    : NO
+    Xen support                     : NO
+    Xen emulation                   : NO
+    TCG support                     : YES
+    TCG backend                     : native (aarch64)
+    TCG plugins                     : NO
+    TCG debug enabled               : NO
+    target list                     : aarch64-softmmu
+    default devices                 : YES
+    out of process emulation        : NO
+    vfio-user server                : NO
+
+  Block layer support
+    coroutine backend               : sigaltstack
+    coroutine pool                  : YES
+    Block whitelist (rw)            : 
+    Block whitelist (ro)            : 
+    Use block whitelist in tools    : NO
+    VirtFS (9P) support             : YES
+    replication support             : YES
+    bochs support                   : YES
+    cloop support                   : YES
+    dmg support                     : YES
+    qcow v1 support                 : YES
+    vdi support                     : YES
+    vhdx support                    : YES
+    vmdk support                    : YES
+    vpc support                     : YES
+    vvfat support                   : YES
+    qed support                     : YES
+    parallels support               : YES
+    FUSE exports                    : NO
+    VDUSE block exports             : NO
+
+  Crypto
+    TLS priority                    : NORMAL
+    GNUTLS support                  : NO
+    libgcrypt                       : NO
+    nettle                          : NO
+    SM4 ALG support                 : NO
+    SM3 ALG support                 : NO
+    AF_ALG support                  : NO
+    rng-none                        : NO
+    Linux keyring                   : YES
+    Linux keyutils                  : NO
+
+  User interface
+    D-Bus display                   : YES
+    SDL support                     : NO
+    SDL image support               : NO
+    GTK support                     : NO
+    pixman                          : YES 0.46.4
+    VTE support                     : NO
+    PNG support                     : NO
+    VNC support                     : NO
+    VNC D-Bus server (qemu-vnc)     : NO
+    spice protocol support          : NO
+    curses support                  : NO
+    brlapi support                  : NO
+
+  Graphics backends
+    VirGL support                   : NO
+    Rutabaga support                : NO
+
+  Audio backends
+    OSS support                     : NO
+    sndio support                   : NO
+    ALSA support                    : NO
+    PulseAudio support              : NO
+    PipeWire support                : NO
+    JACK support                    : NO
+
+  Network backends
+    AF_XDP support                  : NO
+    passt support                   : YES
+    slirp support                   : YES 4.9.7
+    vde support                     : NO
+    netmap support                  : NO
+    l2tpv3 support                  : YES
+
+  Dependencies
+    libtasn1                        : NO
+    PAM                             : NO
+    iconv support                   : NO
+    blkio support                   : NO
+    curl support                    : NO
+    Multipath support               : NO
+    Linux AIO support               : NO
+    Linux io_uring support          : NO
+    ATTR/XATTR support              : YES
+    RDMA support                    : NO
+    fdt support                     : YES
+    libcap-ng support               : NO
+    bpf support                     : NO
+    rbd support                     : NO
+    smartcard support               : NO
+    U2F support                     : NO
+    libusb                          : NO
+    usb net redir                   : NO
+    OpenGL support (epoxy)          : NO
+    GBM                             : NO
+    libiscsi support                : NO
+    libnfs support                  : NO
+    seccomp support                 : NO
+    hv-balloon support              : YES
+    TPM support                     : YES
+    IGVM support                    : NO
+    libssh support                  : NO
+    lzo support                     : NO
+    snappy support                  : NO
+    bzip2 support                   : NO
+    lzfse support                   : NO
+    zstd support                    : NO
+    Query Processing Library support: NO
+    UADK Library support            : NO
+    qatzip support                  : NO
+    NUMA host support               : NO
+    capstone                        : NO
+    libpmem support                 : NO
+    libdaxctl support               : NO
+    libcbor support                 : NO
+    libudev                         : NO
+    FUSE lseek                      : NO
+    selinux                         : NO
+    libdw                           : NO
+    valgrind                        : NO
+
+  Subprojects (for host machine)
+    berkeley-softfloat-3            : YES
+    berkeley-testfloat-3            : YES
+    keycodemapdb                    : YES
+
+  User defined options
+    Cross files                     : config-meson.cross
+    Native files                    : config-meson.native
+    bpf                             : disabled
+    bzip2                           : disabled
+    curl                            : disabled
+    curses                          : disabled
+    docs                            : disabled
+    fdt                             : system
+    gcrypt                          : disabled
+    gnutls                          : disabled
+    gtk                             : disabled
+    guest_agent                     : disabled
+    libiscsi                        : disabled
+    libnfs                          : disabled
+    libssh                          : disabled
+    libusb                          : disabled
+    libvduse                        : disabled
+    lzfse                           : disabled
+    lzo                             : disabled
+    multiprocess                    : disabled
+    nettle                          : disabled
+    png                             : disabled
+    prefix                          : /opt/schlen-qemu-install
+    sdl                             : disabled
+    sdl_image                       : disabled
+    seccomp                         : disabled
+    slirp                           : enabled
+    snappy                          : disabled
+    spice                           : disabled
+    stack_protector                 : disabled
+    trace_backends                  : nop
+    usb_redir                       : disabled
+    vhost_crypto                    : disabled
+    vhost_kernel                    : disabled
+    vhost_net                       : disabled
+    vhost_user                      : disabled
+    vhost_user_blk_server           : disabled
+    vhost_vdpa                      : disabled
+    virtfs                          : enabled
+    vnc                             : disabled
+    vte                             : disabled
+    werror                          : false
+    xen                             : disabled
+    xen_pci_passthrough             : disabled
+    zstd                            : disabled
+
+Found ninja-1.10.1 at /usr/bin/ninja
+Running postconf script '/root/schlen-qemu/build-aarch64/pyvenv/bin/python3 /root/schlen-qemu/qemu-11.1.4/scripts/symlink-install-tree.py'

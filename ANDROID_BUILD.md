@@ -1,6 +1,6 @@
 # QEMU Android/NDK build record (Schlen fork)
 
-This file records the provenance of the QEMU 11.1.4 binaries used by Schlen Terminal's QEMU TCG runtime. It is a factual build record; full build scripts and Termux-derived patch files are still being consolidated into this repository.
+This file records the provenance of the QEMU 11.1.4 binaries used by Schlen Terminal's QEMU TCG runtime. The recovered Termux-derived patches, aarch64 setjmp sources, NDK wrappers, configure logs and a reproducible build script are archived under `android/`.
 
 ## Baseline
 
@@ -13,7 +13,7 @@ This file records the provenance of the QEMU 11.1.4 binaries used by Schlen Term
 
 - Target: Android AArch64 (`qemu-system-aarch64`, `qemu-img`), NDK r27 (`27.0.12077973`), Meson 1.12.1, Ninja 1.10.1.
 - Termux AArch64 sysroot dependencies: glib, pixman, libslirp, libffi, pcre2, zlib, iconv; self-built `libfdt`.
-- Termux Android patches and build scripts were used as reference; Android/Termux patch files will be tracked here in a follow-up commit.
+- Termux Android patches and build scripts are archived under `android/patches/` and `android/build-android.sh`; exact configure arguments come from `android/config.log`.
 - `patchelf` 0.19.3 was used to normalize `NEEDED`, `SONAME` and `RUNPATH` in the produced shared library closure.
 - Every native ELF in the closure has 16 KB-aligned LOAD segments for Android 17 compatibility.
 
@@ -39,7 +39,16 @@ These binaries are packaged in `BR-get/schlen-runtime` under `prebuilt/qemu/arm6
 | `libslirp.so` | 134321 | `86093801cd56caab1465aa2c1c63e1f5c105067387552a5f81b68bef8b007538` |
 | `libz.so` | 134297 | `65edcdeff66cef9e0cb92f945c97a0aaea31ea6a317d57305d8847ff9af2607d` |
 
+## Build inputs archived in this fork (2026-12-16)
+
+- `android/patches/` (23 Termux/Android compatibility patches)
+- `android/setjmp-aarch64/` (bionic setjmp assembly and headers)
+- `android/ndk-bin/` (NDK r27 wrapper scripts)
+- `android/build-android.sh` (reconstructed from the recorded configure arguments)
+- `android/config.log`, `android/configure.log` (raw logs from the build node)
+- All 15 packaged `.so` files were verified byte-for-byte against the build node output by SHA256.
+
 ## Follow-up required in this fork
 
-- Add the exact configure flags, Termux-derived patches and reproducible build script used on the build node.
-- Re-run the build from this repository and compare the resulting SHA256 list before replacing the binary closure in `BR-get/schlen-runtime`.
+- Recover/document the exact `patchelf` command sequence used to normalize NEEDED/SONAME/RUNPATH.
+- Re-run `android/build-android.sh` from a clean source checkout and compare resulting SHA256 values before replacing the binary closure in `BR-get/schlen-runtime`.
