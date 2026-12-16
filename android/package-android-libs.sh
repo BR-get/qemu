@@ -33,9 +33,10 @@ for file in "$OUT_DIR"/*.so; do
     libqemu-*) ;;
     *) args+=(--set-soname "$name") ;;
   esac
+  needed="$(patchelf --print-needed "$file")"
   for pair in "${REPLACEMENTS[@]}"; do
     read -r old new <<< "$pair"
-    if patchelf --print-needed "$file" | grep -qx "$old"; then
+    if printf '%s\n' "$needed" | grep -qx "$old"; then
       args+=(--replace-needed "$old" "$new")
     fi
   done
@@ -44,3 +45,4 @@ done
 
 echo "Packaged closure in $OUT_DIR"
 sha256sum "$OUT_DIR"/*.so | sort
+
