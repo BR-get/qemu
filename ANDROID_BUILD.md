@@ -60,3 +60,13 @@ These binaries are packaged in `BR-get/schlen-runtime` under `prebuilt/qemu/arm6
 - Second clean build at the original path names (`qemu-11.1.4` / `build-aarch64`): `qemu-system-aarch64` sha256 `f838e703ea72d1bddd355f8a6398b25cfaf8be192a37fc46a07e846f58c29e25`, `qemu-img` `a03127b12ae2d0e7fed5d2b49701ad23a78252c05306e6d06ea68fcf0525b923`.
 - Both clean builds succeeded; byte-for-byte identity with the originally packaged `.so` closure was not achieved (build paths/toolchain invocation affect hashes). The `patchelf` transformation was reconstructed: dependency libraries are copied from the Termux sysroot under unversioned names, given `--set-soname <name>` and `--set-rpath '$ORIGIN'`, and versioned `NEEDED` entries are rewritten via `--replace-needed` (`libz.so.1 -> libz.so`, `libgio-2.0.so.0 -> libgio-2.0.so`, `libgobject-2.0.so.0 -> libgobject-2.0.so`, `libglib-2.0.so.0 -> libglib-2.0.so`, `libgmodule-2.0.so.0 -> libgmodule-2.0.so`, `libfdt.so.1 -> libfdt.so`). The script is archived at `android/package-android-libs.sh`; byte-identical closure validation and device runtime validation of a replacement closure remain follow-up items.
 
+## Closure replacement and device validation (2026-12-17)
+
+- Fixed the packaging script race: `set -o pipefail` combined with `grep` -q` could terminate `patchelf --print-needed` early (SIGPIPE) and silently skip the first replacement (`libz.so.1 -> libz.so`). The script now captures `patchelf --print-needed` once and matches via `printf | grep -qx`.
+- Packaged `qemu-android-libs-final` from the clean `build-aarch64` output on the 20-core/40GB node and replaced `schlen-runtime/prebuilt/qemu/arm64-v8a`:
+  - `libqemu-system-aarch64.so`: 36,127,625 bytes, SHA256 `4ecbf72ee8fd2ce7466fe06abfd805c24c9b1c4797dbddd5ea403cb91928c831`
+  - `libqemu-img.so`: 2,301,729 bytes, SHA256 `54463bc813bd104322f20c3f8ef8526a24600e6dadefe682c8d5e96c094cdc1e`
+  - All NEEDED entries are unversioned (`libz.so`, `libgio-2.0.so`, `libgobject-2.0.so`, `libglib-2.0.so`, `libgmodule-2.0.so`, `libfdt.so`), RUNPATH is `$ORIGIN`.
+- Device validation on 519dbac8 (Android 17 / arm64): installed APK reports SHA256 `09b49af7...` for `libqemu-system-aarch64.so` and `a6f89bad...` for `libqemu-img.so` after AGP stripping; both `--version` commands print QEMU 11.1.4. ST UI "启动 QEMU" booted Alpine 3.25.0 (kernel 7.3.7-1-virt) to `=== SCHLEN READY ===`; sending `uname -a` through the terminal returned the aarch64 Alpine kernel line.
+- Byte-for-byte identity with the original closure is still not achieved (build paths / toolchain metadata / patchelf layout differ).
+
