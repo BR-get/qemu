@@ -52,3 +52,11 @@ These binaries are packaged in `BR-get/schlen-runtime` under `prebuilt/qemu/arm6
 
 - Recover/document the exact `patchelf` command sequence used to normalize NEEDED/SONAME/RUNPATH.
 - Re-run `android/build-android.sh` from a clean source checkout and compare resulting SHA256 values before replacing the binary closure in `BR-get/schlen-runtime`.
+
+## Clean rebuild attempt (2026-12-16, remote 20-core/40GB node)
+
+- Clean source extracted from `qemu-11.1.4.tar.xz`, 23 Termux/Android patches applied, configured with the recorded flags, built with `ninja -j10` on a fresh 20-core/40GB Ubuntu node.
+- First clean build (source/build dirs `clean-src` / `build-clean`): `qemu-system-aarch64` sha256 `c335ad5ac2d07b49ebe271d2e462aaa49b6685d2225025c0a5cc94df717a3ada`, `qemu-img` `f81a7af81e5a258da1428e3ad73fc606f8e39d64a4794c2242fde03815506e39`.
+- Second clean build at the original path names (`qemu-11.1.4` / `build-aarch64`): `qemu-system-aarch64` sha256 `f838e703ea72d1bddd355f8a6398b25cfaf8be192a37fc46a07e846f58c29e25`, `qemu-img` `a03127b12ae2d0e7fed5d2b49701ad23a78252c05306e6d06ea68fcf0525b923`.
+- Both clean builds succeeded; byte-for-byte identity with the originally packaged `.so` closure was not achieved (build paths/toolchain invocation affect hashes). The `patchelf` transformation was reconstructed: dependency libraries are copied from the Termux sysroot under unversioned names, given `--set-soname <name>` and `--set-rpath '$ORIGIN'`, and versioned `NEEDED` entries are rewritten via `--replace-needed` (`libz.so.1 -> libz.so`, `libgio-2.0.so.0 -> libgio-2.0.so`, `libgobject-2.0.so.0 -> libgobject-2.0.so`, `libglib-2.0.so.0 -> libglib-2.0.so`, `libgmodule-2.0.so.0 -> libgmodule-2.0.so`, `libfdt.so.1 -> libfdt.so`). The script is archived at `android/package-android-libs.sh`; byte-identical closure validation and device runtime validation of a replacement closure remain follow-up items.
+
